@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Secure Systems Global | Корпоративный портал</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="#" class="nav-logo" onclick="showPage('home')">
+        <span
+          style="
+            background: var(--primary-color);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 6px;
+          "
+          >S</span
+        >
+        AkDiDa
+      </a>
+      <div class="nav-links">
+        <a href="#" onclick="showPage('home')">Главная</a>
+        <a href="#">Решения</a>
+        <a href="#">О компании</a>
+        <a href="#" class="btn-nav" onclick="showPage('login')"
+          >Личный кабинет</a
+        >
+      </div>
+    </nav>
+
+    <!-- Секция: ГЛАВНАЯ СТРАНИЦА (index.html) -->
+    <div id="home" class="page-section active">
+      <div class="hero">
+        <h1>Ваша безопасность — наш главный приоритет</h1>
+        <p>
+          Дипломная работа: Studying attacker behavior using honeypot
+          infrastructure <br />
+          Сделали: Амангелді Акжан, Баятанов Даурен, Усенова Дильназ
+        </p>
+        <button
+          class="btn-primary"
+          style="width: auto; padding: 1rem 2rem"
+          onclick="showPage('login')"
+        >
+          Приступить к работе
+        </button>
+
+        <div class="features">
+          <div class="feature-card">
+            <h3>Akzhan</h3>
+            <p>
+              Мастерски уклоняется от обязанностей, но всегда выглядит занятым.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Dilnaz</h3>
+            <p>
+              Всегда делает вид, что работает, но никто толком не знает, чем.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Dauren</h3>
+            <p>Мастерски всё портит, но без него было бы скучно.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Секция: СТРАНИЦА ВХОДА (index.html) -->
+    <div id="login" class="page-section">
+      <div class="login-container">
+        <div class="login-card">
+          <h2 style="margin-top: 0">Вход в систему</h2>
+          <p
+            style="
+              color: var(--text-muted);
+              font-size: 0.9rem;
+              margin-bottom: 1.5rem;
+            "
+          >
+            Введите свои корпоративные данные
+          </p>
+
+          <div class="alert-box">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path
+                fill-rule="evenodd"
+                d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z"
+                clip-rule="evenodd"
+              />
+            </svg>
+            Внимание: Сессия устарела. Войдите снова.
+          </div>
+
+          <form id="loginForm">
+            <div class="form-group">
+              <label>Имя пользователя</label>
+              <input
+                type="text"
+                id="username"
+                placeholder="ivan.ivanov"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label>Пароль</label>
+              <input
+                type="password"
+                id="password"
+                placeholder="••••••••"
+                required
+              />
+            </div>
+            <button type="submit" class="btn-primary">Авторизоваться</button>
+          </form>
+
+          <p style="margin-top: 1.5rem; font-size: 0.85rem">
+            <a
+              href="#"
+              style="color: var(--primary-color); text-decoration: none"
+              onclick="showPage('home')"
+              >← Вернуться на главную</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      &copy; Дипломная работа: AkDiDa. <br />
+      Данный портал является частной собственностью. <br />
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
